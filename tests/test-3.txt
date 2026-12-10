@@ -1,0 +1,5 @@
+Mon: Lee shipped the login fix
+Tue: Mia updated the help docs
+Wed: Lee started on the search feature, going well
+Thu: Mia finished the FAQ page
+notes: next week Lee continues search, Mia starts the release notes. Everything on track.

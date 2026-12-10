@@ -1,0 +1,7 @@
+[Mon 9:14] Dana: backend API for the invoice export is done, merged to main
+[Mon 9:20] me: nice. still waiting on Raj for the staging credentials, can't test the export without them
+[Tue 11:02] Priya: design review for the new dashboard moved to Thursday
+[Tue 14:30] me: lol who ordered the pizza
+[Wed 10:15] Dana: fixed the date bug in reports, QA passed
+[Wed 16:40] Tom: client asked if we can add CSV export too, not sure on timeline
+my notes: next week start dashboard build, finish invoice export testing once Raj sends creds. Vendor contract renewal due end of month, no one has started it.

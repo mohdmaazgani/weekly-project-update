@@ -1,0 +1,5 @@
+Mon: Omar says the payment integration is finished
+Tue: Nina says payment integration still has 2 failing tests
+Wed: waiting on someone from finance to approve the new pricing
+Thu: demo is Friday, slides not started
+notes: next week launch prep. Hoping pricing gets approved by Monday.
