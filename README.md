@@ -23,7 +23,19 @@ my notes: next week start dashboard build. Vendor contract renewal due end of mo
 **Output**
 
 ```
-[PASTE YOUR REAL OUTPUT FROM THE LATEST test-1 RUN HERE]
+Blockers
+- Invoice export testing is stuck. Waiting on: Raj (staging credentials).
+
+Progress
+- Invoice export backend is finished and merged to main (Dana).
+
+Next week
+- Start the dashboard build.
+- Finish invoice export testing once Raj sends the credentials.
+
+Risks
+- Vendor contract renewal is due end of month and has no owner, so it could lapse.
+- Client asked for CSV export too. Timeline is unknown (Tom), so it could add unplanned work.
 ```
 
 ## What I changed after testing
